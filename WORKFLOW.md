@@ -119,6 +119,8 @@ Current baseline used by the core packs:
   `settings-and-config.md`, `extension-development.md`, `ocmod.md`, `release-and-packaging.md`,
   `twig-theming.md`, `seo-and-routing.md`, `testing-and-verification.md`)
 
+Latest upstream tag checked on 2026-12-10: `v3.0.4.6`. The packs above are not re-baselined to it yet; `events.md` has a section verified on `v3.0.4.6`.
+
 Raw source convention:
 - `https://raw.githubusercontent.com/19th19th/LiveStore/{tag}/upload/{path}`
 
